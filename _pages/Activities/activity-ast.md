@@ -35,7 +35,7 @@ info:
         - "Where do you think inherited attributes might come from?"
         - "What are some other attributes you might associate with productions?"
     - model: |
-        <a title="Dcoetzee, CC0, via Wikimedia Commons" href="https://commons.wikimedia.org/wiki/File:Abstract_syntax_tree_for_Euclidean_algorithm.svg"><img width="512" alt="Abstract syntax tree for Euclidean algorithm" src="https://upload.wikimedia.org/wikipedia/commons/thumb/c/c7/Abstract_syntax_tree_for_Euclidean_algorithm.svg/512px-Abstract_syntax_tree_for_Euclidean_algorithm.svg.png"></a>
+        <a title="Dcoetzee, CC0, via Wikimedia Commons" href="https://commons.wikimedia.org/wiki/File:Abstract_syntax_tree_for_Euclidean_algorithm.svg"><img width="512" alt="Abstract syntax tree for Euclidean algorithm" src="https://upload.wikimedia.org/wikipedia/commons/c/c7/Abstract_syntax_tree_for_Euclidean_algorithm.svg"></a>
         <br>
         <script type="syntaxhighlighter" class="brush: cpp"><![CDATA[
         /* From https://en.wikipedia.org/wiki/Abstract_syntax_tree */
