@@ -30,7 +30,7 @@ info:
         - "What lines do you think are matched by each of the regular expressions?"
         - "How would you modify the phone number matching regular expression to allow an optional space in-between the area code and phone number?"
     - model: |
-        CS Unplugged Finite State Machine Activity (link no longer available)
+        CS Unplugged Finite State Machine Activity
       title: Languages for a Finite State Machine
       questions:
         - "What pattern of A and B would take one from Shipwreck Bay to Treasure Island?"
